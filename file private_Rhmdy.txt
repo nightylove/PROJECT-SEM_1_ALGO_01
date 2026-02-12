@@ -1,0 +1,8 @@
+Ini file biodata_beliau.
+File I/O sedang dipelajari.
+Nama    : Rahmadi Subagio
+Jurusan : Teknik Informatika
+Dosen   : Yudi Herdiana,S.T,M.T.
+Matkul  : Algoritma & Pemrograman
+Semester: 1
+Baris tambahan.

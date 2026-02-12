@@ -1,0 +1,6 @@
+rahmadi subagio,100,100,100
+rama mulyadi,65,78,88
+dedi mubarok,90,89,70
+RAHMADI,100,100,100
+DEDI,88,78,90
+UJANG,77,69,80

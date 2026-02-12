@@ -1,0 +1,2 @@
+Halo praktikum File I/O!
+Ini adalah baris kedua.

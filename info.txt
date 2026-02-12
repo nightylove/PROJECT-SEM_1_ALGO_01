@@ -1,0 +1,6 @@
+Ini file pertama saya.
+File I/O sedang dipelajari.
+Nama : Rahmadi Subagio
+Jurusan : Teknik Informatika
+Semester : 3
+Baris tambahan.
